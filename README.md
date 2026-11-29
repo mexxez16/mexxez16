@@ -6,7 +6,7 @@
 
 I build AI that reasons on structure: knowledge graphs that do more than passive retrieval. My focus is Graph-RAG and agentic workflows that keep LLM output verifiable, hallucination-resistant and resource-efficient — local-first, no data center required.
 
-- 🌱 **Creating SGDiRAG** — a neuro-symbolic Graph-RAG/GNN architectures where the knowledge graph dynamically feeds LLM reasoning (evaluation write-ups coming)
+- 🌱 **Creating SGDiRAG** — neuro-symbolic Graph-RAG/GNN architectures where the knowledge graph dynamically feeds LLM reasoning (evaluation write-ups coming)
 - 🛠️ **Currently building:** various apps, reproducible setups for GNNs, Graph-RAG, Agentic structures
 - 📚 **Currently learning:** next-gen Graph-RAG, GNNs, ontology engineering
 - 💬 **Ask me about:** knowledge graphs, hallucination reduction, local-first AI, evaluation methodology
