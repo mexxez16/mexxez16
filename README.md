@@ -16,7 +16,6 @@ I build AI that reasons on structure: knowledge graphs that do more than passive
 
 **AI & ML**
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![PyTorch Geometric](https://img.shields.io/badge/-PyTorch_Geometric-EE4C2C?style=flat-square)
 ![spaCy](https://img.shields.io/badge/-spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white)
@@ -43,6 +42,7 @@ I build AI that reasons on structure: knowledge graphs that do more than passive
 
 **Backend**
 
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Rust](https://img.shields.io/badge/-Rust-DEA584?style=flat-square&logo=rust&logoColor=black)
 ![Rust WebAssembly](https://img.shields.io/badge/-Rust→WASM-654FF0?style=flat-square&logo=webassembly&logoColor=white)
 ![Zig](https://img.shields.io/badge/-Zig-F7A41D?style=flat-square&logo=zig&logoColor=black)
