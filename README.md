@@ -54,9 +54,10 @@ I build AI that reasons on structure: knowledge graphs that do more than passive
 **Workflow & Tooling**
 
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Zed](https://img.shields.io/badge/-Zed-2D2D2D?style=flat-square&logo=zed&logoColor=white)
-![Cursor](https://img.shields.io/badge/-Cursor-000000?style=flat-square&logo=cursor&logoColor=white)
 ![Kiri](https://img.shields.io/badge/-Kiri-14B8A6?style=flat-square)
+![Cursor](https://img.shields.io/badge/-Cursor-000000?style=flat-square&logo=cursor&logoColor=white)
+![Zed](https://img.shields.io/badge/-Zed-2D2D2D?style=flat-square&logo=zed&logoColor=white)
+
 
 ## Featured
 
