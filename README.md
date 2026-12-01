@@ -2,7 +2,7 @@
 
 # Hi, I'm Max 👋
 
-**AI Engineer · Knowledge Graphs · Neuro-Symbolic AI · Agentic Systems**
+**AI Engineer · Knowledge Graphs · Neuro-Symbolic AI · Agentic Systems · Machine Learning**
 
 I build AI that reasons on structure: knowledge graphs that do more than passive retrieval. My focus is Graph-RAG and agentic workflows that keep LLM output verifiable, hallucination-resistant and resource-efficient — local-first, no data center required.
 
