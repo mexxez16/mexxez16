@@ -2,7 +2,7 @@
 
 # Hi, I'm Max 👋
 
-**AI Engineer · Knowledge Graphs · Neuro-Symbolic AI · Agentic Systems · Machine Learning**
+**AI Engineering · Knowledge Graphs · Neuro-Symbolic AI · Agentic Systems · Machine Learning**
 
 With Vinaet.de, I built my own e-commerce store with interactive elements. This knowledge, experience and approach to digital craftsmanship, combined with my background in economics (abstract logic, data, statistics and maths) and political science (writing, analysis and synthesis), has enabled me to forge a path into understanding, applying and developing frontier edge AI.
 
