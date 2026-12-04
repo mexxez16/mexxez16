@@ -21,6 +21,7 @@ Today I build AI that reasons on structure: knowledge graphs that do more than p
 ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![PyTorch Geometric](https://img.shields.io/badge/-PyTorch_Geometric-EE4C2C?style=flat-square)
 ![spaCy](https://img.shields.io/badge/-spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white)
+![bitsandbytes](https://img.shields.io/badge/-bitsandbytes-1C3C3C?style=flat-square)
 
 **Graphs & Data**
 
