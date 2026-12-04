@@ -6,7 +6,7 @@
 
 With Vinaet.de, I built my own e-commerce store with interactive elements. This knowledge, experience and approach to digital craftsmanship, combined with my background in economics (abstract logic, data, statistics and maths) and political science (writing, analysis and synthesis), has enabled me to forge a path into understanding, applying and developing frontier edge AI.
 
-Today I build AI that reasons on structure: knowledge graphs that do more than passive retrieval. My focus is Graph-RAG, GNN and agentic workflows that keep LLM output verifiable, hallucination-resistant, following instructions and resource-efficient — local-first, no data center required.
+Today I build AI that reasons on structure: knowledge graphs that do more than passive retrieval. My focus is Graph-RAG, GNN and agentic workflows that keep LLM output verifiable, hallucination-resistant, instruction-following and resource-efficient — local-first, no data center required.
 
 - 🌱 **Creating SGDiRAG** — neuro-symbolic Graph-RAG/GNN architectures where the knowledge graph dynamically feeds LLM reasoning (evaluation write-ups coming)
 - 🛠️ **Currently building:** various apps, reproducible setups for GNNs, Graph-RAG, Agentic structures
